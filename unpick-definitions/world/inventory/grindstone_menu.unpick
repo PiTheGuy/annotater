@@ -1,0 +1,18 @@
+unpick v4
+
+group int container_slot_index
+   @scope class net.minecraft.world.inventory.GrindstoneMenu
+   @scope class net.minecraft.world.inventory.GrindstoneMenu$4
+   net.minecraft.world.inventory.GrindstoneMenu.INPUT_SLOT
+   net.minecraft.world.inventory.GrindstoneMenu.ADDITIONAL_SLOT
+   net.minecraft.world.inventory.GrindstoneMenu.RESULT_SLOT
+target_method net.minecraft.world.inventory.GrindstoneMenu$2 <init> (Lnet/minecraft/world/inventory/GrindstoneMenu;Lnet/minecraft/world/Container;III)V
+   param 2 container_slot_index
+target_method net.minecraft.world.inventory.GrindstoneMenu$3 <init> (Lnet/minecraft/world/inventory/GrindstoneMenu;Lnet/minecraft/world/Container;III)V
+   param 2 container_slot_index
+target_method net.minecraft.world.inventory.GrindstoneMenu$4 <init> (Lnet/minecraft/world/inventory/GrindstoneMenu;Lnet/minecraft/world/Container;IIILnet/minecraft/world/inventory/ContainerLevelAccess;)V
+   param 2 container_slot_index
+group int container_slot_index
+   @scope method net.minecraft.world.inventory.GrindstoneMenu quickMoveStack (Lnet/minecraft/world/entity/player/Player;I)Lnet/minecraft/world/item/ItemStack;
+   net.minecraft.world.inventory.GrindstoneMenu.INV_SLOT_START
+   net.minecraft.world.inventory.GrindstoneMenu.USE_ROW_SLOT_END

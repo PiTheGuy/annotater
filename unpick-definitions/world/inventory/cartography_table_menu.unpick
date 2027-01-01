@@ -1,0 +1,19 @@
+unpick v4
+
+group int container_slot_index
+   @scope class net.minecraft.world.inventory.CartographyTableMenu
+   @scope class net.minecraft.world.inventory.CartographyTableMenu$5
+   net.minecraft.world.inventory.CartographyTableMenu.MAP_SLOT
+   net.minecraft.world.inventory.CartographyTableMenu.ADDITIONAL_SLOT
+   net.minecraft.world.inventory.CartographyTableMenu.RESULT_SLOT
+group int container_slot_index
+   @scope method net.minecraft.world.inventory.CartographyTableMenu quickMoveStack (Lnet/minecraft/world/entity/player/Player;I)Lnet/minecraft/world/item/ItemStack;
+   net.minecraft.world.inventory.CartographyTableMenu.INV_SLOT_START
+   net.minecraft.world.inventory.CartographyTableMenu.USE_ROW_SLOT_END
+
+target_method net.minecraft.world.inventory.CartographyTableMenu$3 <init> (Lnet/minecraft/world/inventory/CartographyTableMenu;Lnet/minecraft/world/Container;III)V
+   param 2 container_slot_index
+target_method net.minecraft.world.inventory.CartographyTableMenu$4 <init> (Lnet/minecraft/world/inventory/CartographyTableMenu;Lnet/minecraft/world/Container;III)V
+   param 2 container_slot_index
+target_method net.minecraft.world.inventory.CartographyTableMenu$5 <init> (Lnet/minecraft/world/inventory/CartographyTableMenu;Lnet/minecraft/world/Container;IIILnet/minecraft/world/inventory/ContainerLevelAccess;)V
+   param 2 container_slot_index

@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.inventory.HopperMenu
+   net.minecraft.world.inventory.HopperMenu.CONTAINER_SIZE
+   net.minecraft.world.inventory.AbstractContainerMenu.SLOT_SIZE

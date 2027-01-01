@@ -1,0 +1,23 @@
+unpick v4
+
+group int craft_slot_count
+   net.minecraft.world.inventory.InventoryMenu.CRAFTING_GRID_WIDTH * net.minecraft.world.inventory.InventoryMenu.CRAFTING_GRID_HEIGHT
+target_field net.minecraft.world.inventory.InventoryMenu CRAFT_SLOT_COUNT I craft_slot_count
+group int craft_slot_end
+   net.minecraft.world.inventory.InventoryMenu.CRAFT_SLOT_START + net.minecraft.world.inventory.InventoryMenu.CRAFT_SLOT_COUNT
+target_field net.minecraft.world.inventory.InventoryMenu CRAFT_SLOT_END I craft_slot_end
+group int armor_slot_end
+   net.minecraft.world.inventory.InventoryMenu.ARMOR_SLOT_START + net.minecraft.world.inventory.InventoryMenu.ARMOR_SLOT_END
+group int container_slot_index
+   @scope class net.minecraft.world.inventory.InventoryMenu
+   net.minecraft.world.inventory.InventoryMenu.RESULT_SLOT
+group int container_slot_index
+   @scope method net.minecraft.world.inventory.InventoryMenu quickMoveStack (Lnet/minecraft/world/entity/player/Player;I)Lnet/minecraft/world/item/ItemStack;
+   net.minecraft.world.inventory.InventoryMenu.CRAFT_SLOT_START
+group int
+   @scope method net.minecraft.world.inventory.InventoryMenu getInputGridSlots ()Ljava/util/List;
+   net.minecraft.world.inventory.InventoryMenu.CRAFT_SLOT_START
+   net.minecraft.world.inventory.InventoryMenu.CRAFT_SLOT_END
+group int
+   @scope method net.minecraft.world.inventory.InventoryMenu <init> (Lnet/minecraft/world/entity/player/Inventory;ZLnet/minecraft/world/entity/player/Player;)V
+   net.minecraft.world.inventory.InventoryMenu.CRAFT_SLOT_COUNT

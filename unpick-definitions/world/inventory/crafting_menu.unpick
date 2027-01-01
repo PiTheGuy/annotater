@@ -1,0 +1,16 @@
+unpick v4
+
+group int craft_slot_count
+   net.minecraft.world.inventory.CraftingMenu.CRAFTING_GRID_WIDTH * net.minecraft.world.inventory.CraftingMenu.CRAFTING_GRID_HEIGHT
+target_field net.minecraft.world.inventory.CraftingMenu CRAFT_SLOT_COUNT I craft_slot_count
+group int container_slot_index
+   @scope class net.minecraft.world.inventory.CraftingMenu
+   net.minecraft.world.inventory.CraftingMenu.RESULT_SLOT
+group int container_slot_index
+   @scope method net.minecraft.world.inventory.CraftingMenu quickMoveStack (Lnet/minecraft/world/entity/player/Player;I)Lnet/minecraft/world/item/ItemStack;
+   net.minecraft.world.inventory.CraftingMenu.CRAFT_SLOT_START
+   net.minecraft.world.inventory.CraftingMenu.USE_ROW_SLOT_END
+group int
+   @scope method net.minecraft.world.inventory.CraftingMenu getInputGridSlots ()Ljava/util/List;
+   net.minecraft.world.inventory.CraftingMenu.CRAFT_SLOT_START
+   net.minecraft.world.inventory.CraftingMenu.CRAFT_SLOT_END

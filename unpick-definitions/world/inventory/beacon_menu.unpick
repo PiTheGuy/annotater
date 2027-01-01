@@ -1,0 +1,17 @@
+unpick v4
+
+group int container_slot_index
+   @scope class net.minecraft.world.inventory.BeaconMenu
+   net.minecraft.world.inventory.BeaconMenu.PAYMENT_SLOT
+group int container_slot_index
+   @scope method net.minecraft.world.inventory.BeaconMenu quickMoveStack (Lnet/minecraft/world/entity/player/Player;I)Lnet/minecraft/world/item/ItemStack;
+   net.minecraft.world.inventory.BeaconMenu.INV_SLOT_START
+   net.minecraft.world.inventory.BeaconMenu.USE_ROW_SLOT_END
+group int
+   @scope method net.minecraft.world.inventory.BeaconMenu <init> (ILnet/minecraft/world/Container;)V
+   @scope method net.minecraft.world.inventory.BeaconMenu <init> (ILnet/minecraft/world/Container;Lnet/minecraft/world/inventory/ContainerData;Lnet/minecraft/world/inventory/ContainerLevelAccess;)V
+   net.minecraft.world.inventory.BeaconMenu.DATA_COUNT
+group int
+   @scope method net.minecraft.world.inventory.BeaconMenu encodeEffect (Lnet/minecraft/core/Holder;)I
+   @scope method net.minecraft.world.inventory.BeaconMenu decodeEffect (I)Lnet/minecraft/core/Holder;
+   net.minecraft.world.inventory.BeaconMenu.NO_EFFECT

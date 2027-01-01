@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.inventory.ItemCombinerMenu getInventorySlotEnd ()I
+   net.minecraft.world.inventory.ItemCombinerMenu.INVENTORY_ROWS * net.minecraft.world.inventory.ItemCombinerMenu.INVENTORY_SLOTS_PER_ROW

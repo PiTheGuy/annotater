@@ -1,0 +1,12 @@
+unpick v4
+
+group int container_slot_index
+   @scope method net.minecraft.world.inventory.CrafterMenu quickMoveStack (Lnet/minecraft/world/entity/player/Player;I)Lnet/minecraft/world/item/ItemStack;
+   net.minecraft.world.inventory.CrafterMenu.INV_SLOT_START
+   net.minecraft.world.inventory.CrafterMenu.USE_ROW_SLOT_END
+group int
+   @scope method net.minecraft.world.inventory.CrafterMenu <init> (ILnet/minecraft/world/entity/player/Inventory;Lnet/minecraft/world/inventory/CraftingContainer;Lnet/minecraft/world/inventory/ContainerData;)V
+   net.minecraft.world.inventory.CrafterMenu.SLOT_COUNT
+group int
+   @scope method net.minecraft.world.inventory.CrafterMenu addSlots (Lnet/minecraft/world/entity/player/Inventory;)V
+   net.minecraft.world.inventory.AbstractContainerMenu.SLOT_SIZE

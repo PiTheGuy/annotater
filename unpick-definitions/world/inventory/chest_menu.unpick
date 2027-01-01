@@ -1,0 +1,8 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.inventory.ChestMenu
+   net.minecraft.world.inventory.AbstractContainerMenu.SLOTS_PER_ROW
+group int
+   @scope method net.minecraft.world.inventory.ChestMenu addChestGrid (Lnet/minecraft/world/Container;II)V
+   net.minecraft.world.inventory.AbstractContainerMenu.SLOT_SIZE

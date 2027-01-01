@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.inventory.AbstractCraftingMenu addCraftingGridSlots (II)V
+   net.minecraft.world.inventory.AbstractContainerMenu.SLOT_SIZE

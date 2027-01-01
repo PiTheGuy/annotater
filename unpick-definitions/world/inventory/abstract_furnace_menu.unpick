@@ -1,0 +1,7 @@
+unpick v4
+
+group int container_slot_index
+   @scope class net.minecraft.world.inventory.AbstractFurnaceMenu
+   net.minecraft.world.inventory.AbstractFurnaceMenu.INGREDIENT_SLOT
+   net.minecraft.world.inventory.AbstractFurnaceMenu.FUEL_SLOT
+   net.minecraft.world.inventory.AbstractFurnaceMenu.RESULT_SLOT

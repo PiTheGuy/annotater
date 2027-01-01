@@ -1,0 +1,11 @@
+unpick v4
+
+group int container_slot_index
+   @scope method net.minecraft.world.inventory.LoomMenu quickMoveStack (Lnet/minecraft/world/entity/player/Player;I)Lnet/minecraft/world/item/ItemStack;
+   net.minecraft.world.inventory.LoomMenu.INV_SLOT_START
+   net.minecraft.world.inventory.LoomMenu.USE_ROW_SLOT_END
+
+group int
+   @scope class net.minecraft.world.inventory.LoomMenu
+   @scope class net.minecraft.world.inventory.LoomMenu$6
+   net.minecraft.world.inventory.LoomMenu.PATTERN_NOT_SET

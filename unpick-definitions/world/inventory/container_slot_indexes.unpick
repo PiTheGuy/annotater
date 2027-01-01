@@ -1,0 +1,92 @@
+unpick v4
+
+group int container_slot_index
+   net.minecraft.world.inventory.AbstractContainerMenu.SLOT_CLICKED_OUTSIDE
+
+target_method net.minecraft.world.inventory.AbstractContainerMenu isValidSlotIndex (I)Z
+   param 0 container_slot_index
+target_method net.minecraft.world.inventory.AbstractContainerMenu setRemoteSlot (ILnet/minecraft/world/item/ItemStack;)V
+   param 0 container_slot_index
+target_method net.minecraft.world.inventory.AbstractContainerMenu setRemoteSlotUnsafe (ILnet/minecraft/network/HashedStack;)V
+   param 0 container_slot_index
+target_method net.minecraft.world.inventory.AbstractContainerMenu getSlot (I)Lnet/minecraft/world/inventory/Slot;
+   param 0 container_slot_index
+target_method net.minecraft.world.inventory.AbstractContainerMenu quickMoveStack (Lnet/minecraft/world/entity/player/Player;I)Lnet/minecraft/world/item/ItemStack;
+   param 1 container_slot_index
+target_method net.minecraft.world.inventory.AbstractContainerMenu setSelectedBundleItemIndex (II)V
+   param 0 container_slot_index
+target_method net.minecraft.world.inventory.AbstractContainerMenu clicked (IILnet/minecraft/world/inventory/ContainerInput;Lnet/minecraft/world/entity/player/Player;)V
+   param 0 container_slot_index
+target_method net.minecraft.world.inventory.AbstractContainerMenu doClick (IILnet/minecraft/world/inventory/ContainerInput;Lnet/minecraft/world/entity/player/Player;)V
+   param 0 container_slot_index
+target_method net.minecraft.world.inventory.AbstractContainerMenu setItem (IILnet/minecraft/world/item/ItemStack;)V
+   param 0 container_slot_index
+target_method net.minecraft.world.inventory.AbstractContainerMenu moveItemStackTo (Lnet/minecraft/world/item/ItemStack;IIZ)Z
+   param 1 container_slot_index
+   param 2 container_slot_index
+target_method net.minecraft.world.inventory.AbstractContainerMenu findSlot (Lnet/minecraft/world/Container;I)Ljava/util/OptionalInt;
+   param 1 container_slot_index
+
+target_method net.minecraft.client.gui.screens.inventory.AbstractContainerScreen slotClicked (Lnet/minecraft/world/inventory/Slot;IILnet/minecraft/world/inventory/ContainerInput;)V
+   param 1 container_slot_index
+
+target_method net.minecraft.client.multiplayer.MultiPlayerGameMode handleContainerInput (IIILnet/minecraft/world/inventory/ContainerInput;Lnet/minecraft/world/entity/player/Player;)V
+   param 1 container_slot_index
+
+target_method net.minecraft.core.NonNullList get (I)Ljava/lang/Object;
+   param 0 container_slot_index
+target_method net.minecraft.core.NonNullList set (ILjava/lang/Object;)Ljava/lang/Object;
+   param 0 container_slot_index
+target_method net.minecraft.world.Container getItem (I)Lnet/minecraft/world/item/ItemStack;
+   param 0 container_slot_index
+target_method net.minecraft.world.Container removeItem (II)Lnet/minecraft/world/item/ItemStack;
+   param 0 container_slot_index
+target_method net.minecraft.world.Container removeItemNoUpdate (I)Lnet/minecraft/world/item/ItemStack;
+   param 0 container_slot_index
+target_method net.minecraft.world.Container setItem (ILnet/minecraft/world/item/ItemStack;)V
+   param 0 container_slot_index
+target_method net.minecraft.world.Container canPlaceItem (ILnet/minecraft/world/item/ItemStack;)Z
+   param 0 container_slot_index
+target_method net.minecraft.world.Container canTakeItem (Lnet/minecraft/world/Container;ILnet/minecraft/world/item/ItemStack;)Z
+   param 1 container_slot_index
+
+target_method net.minecraft.world.inventory.ContainerListener slotChanged (Lnet/minecraft/world/inventory/AbstractContainerMenu;ILnet/minecraft/world/item/ItemStack;)V
+   param 1 container_slot_index
+   
+target_method net.minecraft.world.entity.SlotProvider getSlot (I)Lnet/minecraft/world/entity/SlotAccess;
+   param 0 container_slot_index
+   
+target_method net.minecraft.world.WorldlyContainer canPlaceItemThroughFace (ILnet/minecraft/world/item/ItemStack;Lnet/minecraft/core/Direction;)Z
+   param 0 container_slot_index
+target_method net.minecraft.world.WorldlyContainer canTakeItemThroughFace (ILnet/minecraft/world/item/ItemStack;Lnet/minecraft/core/Direction;)Z
+   param 0 container_slot_index
+
+target_method net.minecraft.world.inventory.ItemCombinerMenuSlotDefinition$Builder withSlot (IIILjava/util/function/Predicate;)Lnet/minecraft/world/inventory/ItemCombinerMenuSlotDefinition$Builder;
+   param 0 container_slot_index
+target_method net.minecraft.world.inventory.ItemCombinerMenuSlotDefinition$Builder withResultSlot (III)Lnet/minecraft/world/inventory/ItemCombinerMenuSlotDefinition$Builder;
+   param 0 container_slot_index
+
+target_method net.minecraft.world.inventory.Slot <init> (Lnet/minecraft/world/Container;III)V
+   param 1 container_slot_index
+
+target_method net.minecraft.world.inventory.FurnaceFuelSlot <init> (Lnet/minecraft/world/inventory/AbstractFurnaceMenu;Lnet/minecraft/world/Container;III)V
+   param 2 container_slot_index
+
+target_method net.minecraft.world.inventory.FurnaceResultSlot <init> (Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/Container;III)V
+   param 2 container_slot_index
+
+target_method net.minecraft.world.inventory.ArmorSlot <init> (Lnet/minecraft/world/Container;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/EquipmentSlot;IIILnet/minecraft/resources/Identifier;)V
+   param 3 container_slot_index
+
+target_method net.minecraft.world.inventory.BeaconMenu$PaymentSlot <init> (Lnet/minecraft/world/Container;III)V
+   param 1 container_slot_index
+
+target_method net.minecraft.world.inventory.BrewingStandMenu$FuelSlot <init> (Lnet/minecraft/world/Container;III)V
+   param 1 container_slot_index
+target_method net.minecraft.world.inventory.BrewingStandMenu$IngredientsSlot <init> (Lnet/minecraft/world/item/crafting/RecipePropertySet;Lnet/minecraft/world/Container;III)V
+   param 2 container_slot_index
+target_method net.minecraft.world.inventory.BrewingStandMenu$PotionSlot <init> (Lnet/minecraft/world/item/crafting/RecipeAccess;Lnet/minecraft/world/Container;III)V
+   param 2 container_slot_index
+
+target_method net.minecraft.world.inventory.MerchantResultSlot <init> (Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/item/trading/Merchant;Lnet/minecraft/world/inventory/MerchantContainer;III)V
+   param 3 container_slot_index

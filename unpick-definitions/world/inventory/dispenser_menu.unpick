@@ -1,0 +1,13 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.inventory.DispenserMenu <init> (ILnet/minecraft/world/entity/player/Inventory;)V
+   @scope method net.minecraft.world.inventory.DispenserMenu <init> (ILnet/minecraft/world/entity/player/Inventory;Lnet/minecraft/world/Container;)V
+   net.minecraft.world.inventory.DispenserMenu.SLOT_COUNT
+group int
+   @scope method net.minecraft.world.inventory.DispenserMenu add3x3GridSlots (Lnet/minecraft/world/Container;II)V
+   net.minecraft.world.inventory.AbstractContainerMenu.SLOT_SIZE
+group int container_slot_index
+   @scope method net.minecraft.world.inventory.DispenserMenu quickMoveStack (Lnet/minecraft/world/entity/player/Player;I)Lnet/minecraft/world/item/ItemStack;
+   net.minecraft.world.inventory.DispenserMenu.INV_SLOT_START
+   net.minecraft.world.inventory.DispenserMenu.USE_ROW_SLOT_END
