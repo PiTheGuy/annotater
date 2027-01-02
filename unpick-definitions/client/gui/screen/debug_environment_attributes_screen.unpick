@@ -1,0 +1,20 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.debug.DebugEnvironmentAttributeOptionsScreen
+   @scope class net.minecraft.client.gui.screens.debug.DebugEnvironmentAttributeOptionsScreen$AttributesTab
+   @scope class net.minecraft.client.gui.screens.debug.DebugEnvironmentAttributeOptionsScreen$LayerList$Entry
+   net.minecraft.client.gui.screens.debug.DebugEnvironmentAttributeOptionsScreen.SPACING
+   net.minecraft.client.gui.screens.debug.DebugEnvironmentAttributeOptionsScreen.ROW_WIDTH
+group int
+   @scope class net.minecraft.client.gui.screens.debug.DebugEnvironmentAttributeOptionsScreen$AttributeList
+   net.minecraft.client.gui.screens.debug.DebugEnvironmentAttributeOptionsScreen.ITEM_HEIGHT
+group int
+   @scope class net.minecraft.client.gui.screens.debug.DebugEnvironmentAttributeOptionsScreen$AttributesTab
+   net.minecraft.client.gui.screens.debug.DebugEnvironmentAttributeOptionsScreen.SEARCH_BOX_HEIGHT
+group int
+   @scope class net.minecraft.client.gui.screens.debug.DebugEnvironmentAttributeOptionsScreen$LayerList
+   net.minecraft.client.gui.screens.debug.DebugEnvironmentAttributeOptionsScreen.LAYER_ITEM_HEIGHT
+group int
+   @scope method net.minecraft.client.gui.screens.debug.DebugEnvironmentAttributeOptionsScreen rowWidth ()I
+   net.minecraft.client.gui.screens.debug.DebugEnvironmentAttributeOptionsScreen.SCROLLBAR_MARGIN
